@@ -18,7 +18,7 @@
 
 # 🌟 About Me
 
-- 🎓 B.Tech CSE Student at **Lovely Professional University**
+- 🎓 B.Tech CSE Student 2027 at **Lovely Professional University**
 - 🧠 Strong in **Data Structures & Algorithms (C++)**
 - 🤖 Exploring **Machine Learning, NLP & LLMs**
 - 🛠️ Building **Full Stack + AI Integrated Projects**
